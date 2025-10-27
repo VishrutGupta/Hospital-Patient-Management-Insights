@@ -147,7 +147,7 @@ This project demonstrates the use of **SQL Server** and **Power BI** to build a 
 
 ### 💬 **Contact**
 Feel free to reach out for any queries or collaboration opportunities:
-- **LinkedIn**: [Abinesh S](https://www.linkedin.com/in/abineshsekar)
-- **GitHub**: (https://github.com/Abinesh-Data-Analyst)
-- **Email**: (www.neshabi243@gmail.com)
+- **LinkedIn**: [Vishrut Gupta](https://www.linkedin.com/in/vishrut8/)
+- **GitHub**: (https://github.com/VishrutGupta)
+- **Email**: (vishrut214@gmail.com)
 
